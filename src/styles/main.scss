@@ -1,0 +1,17 @@
+@import "variables";
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  padding: 1rem;
+}
+
+button {
+  background: $primary;
+  color: white;
+  padding: 0.6rem 1rem;
+  border: none;
+  margin-right: 0.5rem;
+}
